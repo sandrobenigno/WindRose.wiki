@@ -1,0 +1,1 @@
+<img src="https://github.com/sandrobenigno/WindRose/wiki/images/wr_logo_sidebar.jpg" align="right" />
