@@ -4,6 +4,6 @@
       * [[Base Board Pinout|WR-Base-Board-Pinout]]
       * [[Sensing Ports|Sensing-Ports]]
       * [[ICSP port|ICSP]]
-      * [[Fabricate Yours!|Fabricate-Yours!]]
+      * [[Fabricate Yours!|Fabricate-yours!]]
     * [[Automata Scenario|Automata-Scenario]]
     * [[Sensors Telemetry GUI|Sensors-Telemetry-GUI]]
