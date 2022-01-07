@@ -1,7 +1,7 @@
   * **WindRose Project**
     * [[Home|Home]]
     * [[WindRose Base Board|The-WindRose-Base-Board]]
-      * [[Pinout Mapping|WR-Base-Board-Pinout]]
+      * [[Pinout Mapping|Pin-Mapping]]
       * [[Sensing Ports|Sensing-Ports]]
       * [[ICSP Port|ICSP]]
       * [[Fabricate Yours!|Fabricate-yours!]]
