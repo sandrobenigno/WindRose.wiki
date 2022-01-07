@@ -1,3 +1,6 @@
-<p>The base boards can be connected in many different scenarios according to the intended application. If you keep all them pointing "north up" it will help you to make sure that all the connections are always matching (with no crossing wires needed).</p>
+<p>The base boards can be connected in many different scenarios according to the intended application, like on these examples bellow. <br />
+Powering up one of the cells at the edges will feed all the connected mesh. The traces for that external power bus are calculated to hold up to 3 amps safely. <br />
+Each board has its own power conversion to 5 Volts.</p>
+<p>By keeping them all pointing "north up" it will help you to make sure that all the connections are always matching (with no crossing wires needed).</p>
 
 ![Some possible scenarios of cellular automata.](https://github.com/sandrobenigno/WindRose/wiki/images/scenarios.jpg)
