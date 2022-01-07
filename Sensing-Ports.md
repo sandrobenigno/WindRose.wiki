@@ -1,8 +1,9 @@
 <p>The Sensing Ports are the ones exposed on the relative coordinates of the board. There you can attach sensors and actuators.<br />
 The North has the Analog pins while the South has the Digital ones.</p><br clear="all" />
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/nw_port.jpg" align="left">The NW port has the Analog pins <b>A4</b> and <b>A5</b>.<br />
-These pins are also <b>SDA</b> and <b>SLC</b> respectively.<br />SDA and SCL corresponds to the I2C protocol signal pins as "Serial Data" and "Serial Clock".</p><br clear="all" />
-<p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/ne_port.jpg" align="left">The NE port has the Analog pins <b>A0</b> and <b>A1</b>. </p><br clear="all" />
+These pins are also <b>SDA</b> and <b>SLC</b> respectively.<br />SDA and SCL corresponds to the I2C protocol signal pins as "Serial Data" and "Serial Clock". The I2C protocol is very popular. There are may devices available out there like sensors, actuators, displays, etc.</p><br clear="all" />
+<p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/ne_port.jpg" align="left">The NE port has the Analog pins <b>A0</b> and <b>A1</b>.<br />
+Analog pins are useful for attaching sensors like pots, LDR (Light Dependent Resistor), piezoelectric sensors, etc.</p><br clear="all" />
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/sw_port.jpg" align="left">The SW port has the Digital pins <b>D2</b> and <b>D4</b>.<br /> Pin D2 is very useful as it can be connected to <b>INT0</b> (Hardware Interrupt 0). Therefore, if a high priority sensing is required, it can provide the trigger for an ISR function.</p><br clear="all" />
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/se_port.jpg" align="left">The SE port has the Digital pins <b>~D9</b> and <b>~D10</b>.
 <br />Both pins are capable of PWM (Pulse Wide Modulation), which is useful for dimming LEDs and many other applications that require this type of modulated signal.</p><br clear="all" />
