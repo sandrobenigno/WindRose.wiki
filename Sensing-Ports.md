@@ -1,6 +1,6 @@
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/ne_port.jpg" align="left">The NE port has the Analog pins <b>A0</b> and <b>A1</b>. </p><br clear="all" />
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/se_port.jpg" align="left">The SE port has the Digital pins <b>~D9</b> and <b>~D10</b>.
 <br />Both pins are capable of PWM (Pulse Wide Modulation), which is useful for dimming LEDs and many other applications that require this type of modulated signal.</p><br clear="all" />
-<p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/sw_port.jpg" align="left">The SW port has the Digital pins <b>D2</b> and <b>D4</b>.<br /> The D2 pin is a very useful one, because it corresponds to the <b>INT0</b> (Hardware Interrupt 0). So, if a high priority sensing is needed, it can provide the triggering to an ISR function.</p><br clear="all" />
+<p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/sw_port.jpg" align="left">The SW port has the Digital pins <b>D2</b> and <b>D4</b>.<br /> The D2 pin is a very useful one, because it can be attached to the <b>INT0</b> (Hardware Interrupt 0). So, if a high priority sensing is needed, it can provide the triggering to an ISR function.</p><br clear="all" />
 <p><img src="https://github.com/sandrobenigno/WindRose/wiki/images/nw_port.jpg" align="left">The NW port has the Analog pins <b>A4</b> and <b>A5</b>.<br />
 These pins are also <b>SDA</b> and <b>SLC</b> respectively.<br />SDA and SCL corresponds to the I2C protocol signal pins for Data and Clock.</p><br clear="all" />
