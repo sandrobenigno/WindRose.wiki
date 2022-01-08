@@ -3,6 +3,7 @@
     * [[WindRose Base Board|The-WindRose-Base-Board]]
       * [[Pin Mapping|Pin-Mapping]]
       * [[Sensing Ports|Sensing-Ports]]
+      * [[FTDI Port|FTDI-Port]]
       * [[ICSP Port|ICSP]]
       * [[Fabricate Yours!|Fabricate-yours!]]
     * [[Automata Scenario|Automata-Scenario]]
