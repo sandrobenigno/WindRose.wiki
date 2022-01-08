@@ -5,4 +5,4 @@
 
 <p>Author: Sandro Benigno, thanks to fellow professor Marilia Lyra Bergamo for the inspiration and all the applied resources. She is the one who made this project possible and guided me by her research on Robotic Plants and Complexity Theories.</p>
 
-![The first WindRose boards assembled.](https://github.com/sandrobenigno/WindRose/wiki/images/E.jpg)
+![The first WindRose boards assembled.](https://github.com/sandrobenigno/WindRose/wiki/images/Perpective.jpg)
