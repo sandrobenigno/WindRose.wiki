@@ -1,8 +1,9 @@
   * **WindRose Project**
     * [[Home|Home]]
     * [[WindRose Base Board|The-WindRose-Base-Board]]
-      * [[Base Board Pinout|WR-Base-Board-Pinout]]
+      * [[Pin Mapping|Pin-Mapping]]
       * [[Sensing Ports|Sensing-Ports]]
-      * [[ICSP port|ICSP]]
+      * [[ICSP Port|ICSP]]
+      * [[Fabricate Yours!|Fabricate-yours!]]
     * [[Automata Scenario|Automata-Scenario]]
     * [[Sensors Telemetry GUI|Sensors-Telemetry-GUI]]
