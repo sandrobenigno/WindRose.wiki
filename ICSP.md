@@ -7,3 +7,15 @@ This port also exposes some useful pins:
 * SCK is the digital pin D13.
 
 ![ICSP programming port.](https://github.com/sandrobenigno/WindRose/wiki/images/icsp.jpg)
+
+<p>We need to write a bootloader and set the fuses the first time.<br>
+The command line below is an example with a usbasp programmer on avrdude:</p>
+
+```
+avrdude -c usbasp -p m328p -P usb -B 4 -e -U flash:w:"wrboot.hex":a -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0xFD:m
+```
+
+<p>A new chip is usually factory-set to use an internal clock of 1 MHz.<br>
+The "-B 4" option is for first time writing to a new Atmega 328p chip.<br>
+In this way, the clock is divided by 4 so that programmer can communicate with the chip.<br>
+Setting the fuse bits in the command line above will configure, among other things, the external clock, using the board's 16MHz resonator.</p>
