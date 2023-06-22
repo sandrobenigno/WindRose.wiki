@@ -5,6 +5,7 @@
       * [[Sensing Ports|Sensing-Ports]]
       * [[FTDI Port|FTDI-Port]]
       * [[ICSP Port|ICSP]]
+      * [[Hardware Files|Hardware-Files]]
       * [[Fabricate Yours!|Fabricate-yours!]]
     * [[Automata Scenario|Automata-Scenario]]
     * [[Sensors Telemetry GUI|Sensors-Telemetry-GUI]]
