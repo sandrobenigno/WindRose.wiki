@@ -1,7 +1,7 @@
 The hardware folder contains the following files:
 
 **WindRose_V01_0B.pdf** <br/>
-This file provides the hardware design in PDF format (schematic);<br/>
+This file provides the hardware design in PDF format (schematic exported from Eagle CAD);<br/>
 <br/>
 **WindRose_V01_0B.sch** <br/>
 This is an Eagle CAD file that represents the electronic design schematic; <br/>
