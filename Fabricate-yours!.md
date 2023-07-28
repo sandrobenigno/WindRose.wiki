@@ -1,5 +1,5 @@
 <p>We fabricate our WindRose base boards by using the Seeed Fusion PCB Assembly Service.<br />
-You can make yours easily by clicking <a href="https://www.seeedstudio.com/The-WindRose-Project-Base-Board-g-1346906">here on the Seeed Fusion Gallery</a>. Everything is already set.</p>
+<!-- You can make yours easily by clicking <a href="https://www.seeedstudio.com/The-WindRose-Project-Base-Board-g-1346906">here on the Seeed Fusion Gallery</a>. Everything is already set.</p> -->
 
 ![Illustration of Seeed Fusion PCBA Service and the WindRose Board.](https://github.com/sandrobenigno/WindRose/wiki/images/pcb.jpg)
 
