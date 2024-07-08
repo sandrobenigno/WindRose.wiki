@@ -12,7 +12,7 @@ This port also exposes some useful pins:
 The command line below is an example with a usbasp programmer on avrdude:</p>
 
 ```
-avrdude -c usbasp -p m328p -P usb -B 4 -e -U flash:w:"wrboot.hex":a -U lfuse:w:0xFF:m -U hfuse:w:0xDE:m -U efuse:w:0xFD:m
+avrdude -c usbasp -p m328p -P usb -B 4 -e -U flash:w:"wrboot.hex":a -U lfuse:w:0xFF:m -U hfuse:w:0xDA:m -U efuse:w:0xFD:m
 ```
 
 <p>A new chip is usually factory-set to use an internal clock of 1 MHz.<br>
