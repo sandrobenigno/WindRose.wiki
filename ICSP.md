@@ -8,10 +8,10 @@ This port also exposes some useful pins:
 
 ![ICSP programming port.](https://github.com/sandrobenigno/WindRose/wiki/images/icsp.jpg)
 
-<p>We need to write a bootloader and set the fuses the first time.<br>
-Note: We recently switched from the Uno's bootloader to the one used on the "Arduino Pro or Pro Mini."<br><br>
+<p>We need to write a bootloader and set the fuses the first time.<br><br>
+Note: We recently switched from the Uno's bootloader to the one used on the "Arduino Pro or Pro Mini."<br>
 That's why the high fuse is set to <b>0xDA</b> instead of <b>0xDE</b>.<br>
-Thanks to [Steve Daniels](www.spinningtheweb.org) for diving into it and identifying this need.<br>
+Thanks to <a href="www.spinningtheweb.org">Steve Daniels</a> for diving into it and identifying this need.<br>
 
 The command line below is an example with a usbasp programmer on avrdude:</p>
 
