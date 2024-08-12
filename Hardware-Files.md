@@ -10,6 +10,10 @@ This Eagle CAD file represents the physical design of the board; <br/>
 <br/>
 **WindRose_V01_0B_BOM.xlsx** <br/>
 This file is a Bill of Materials (BOM) sheet that lists all the components and their inventory information; <br/>
+
+**WR_BOM_Generic_DescriptionOnly.xlsx** <br/>
+The generic BOM file provides a detailed description of each component, making it ideal for those who want to manufacture the product in different locations and select the components individually;<br/>
+
 **WindRose_V01_0B_Gerber.zip** <br/>
 Gerber files: These files are Gerber files, which consist of the layers required for fabricating the board; <br/>
 **WindRose_V01_0B_ASSEMB.zip** <br/>
